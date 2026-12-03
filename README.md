@@ -1,5 +1,7 @@
 # withtype
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **Type inference and validation toolkit. Bridge dynamic and static typing worlds.**
 
 ## 描述
@@ -16,9 +18,9 @@ withtype 提供类型推断、验证和转换工具，帮助在动态类型和�
 ## 安装
 
 ```bash
-npm install withtype
+npm installNone github:zkzWilliamzhou/withtype
 # 或
-pip install withtype
+pip install "git+https://github.com/zkzWilliamzhou/withtype.git"
 ```
 
 ## 使用
